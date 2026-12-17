@@ -4,66 +4,42 @@
             "title": "SICIP Recruitment Circular",
             "date": "14 Dec",
             "category": "Notice",
-            "summary": "A recruitment circular for SICIP has been announced by BRAC University."
+            "summary": "A recruitment circular for SICIP has been announced by the university."
         },
         {
             "title": "Admission Test Results Notice, Spring 2027",
             "date": "09 Dec",
             "category": "Notice",
-            "summary": "The admission test results notice for the Spring 2027 semester has been published."
+            "summary": "The admission test results notice for the Spring 2027 term has been published."
         },
         {
             "title": "Registration announcement: Spotlight conversation at BRAC University: The TRIPS Agreement",
             "date": "07 Dec",
-            "category": "Notice",
-            "summary": "Registration is now open for a spotlight conversation at BRAC University focusing on The TRIPS Agreement."
+            "category": "Event",
+            "summary": "Registration is open for a spotlight conversation discussing the TRIPS Agreement at BRAC University."
         },
         {
             "title": "Important Updates and Instructions for Graduating Students – 18th Convocation 2026",
             "date": "01 Dec",
             "category": "Notice",
-            "summary": "Important updates and instructions have been released for students graduating in the 18th Convocation 2026."
-        },
-        {
-            "title": "Final Examinations",
-            "date": "10 Dec",
-            "category": "Academic",
-            "summary": "Final examinations are scheduled to take place."
-        },
-        {
-            "title": "Mid-Term Exams week",
-            "date": "21 Nov",
-            "category": "Academic",
-            "summary": "BRAC University held its mid-term examination week."
-        },
-        {
-            "title": "Durga Puja (Bijoya Dashami) - University Closed",
-            "date": "20 Oct",
-            "category": "Notice",
-            "summary": "The university remained closed on the occasion of Durga Puja (Bijoya Dashami)."
-        },
-        {
-            "title": "Semester/Course Withdraw With W Grade (No Refund)",
-            "date": "17 Oct",
-            "category": "Academic",
-            "summary": "Notice regarding semester or course withdrawal with a 'W' grade and no refund."
+            "summary": "Important updates and instructions have been released for graduating students regarding the 18th Convocation 2026."
         },
         {
             "title": "BRAC University organizes 2nd Khondker Mahbubuddin Ahmed International Moot Court Competition",
             "date": "15 Dec 2026",
-            "category": "Event",
-            "summary": "BRAC University successfully organized the 2nd edition of the Khondker Mahbubuddin Ahmed International Moot Court Competition."
+            "category": "News",
+            "summary": "BRAC University successfully organized the 2nd Khondker Mahbubuddin Ahmed International Moot Court Competition."
         },
         {
             "title": "BRAC University faculty delivers lecture at international architects’ festival",
             "date": "14 Dec 2026",
-            "category": "Event",
-            "summary": "A BRAC University faculty member delivered a lecture at an international architects' festival."
+            "category": "News",
+            "summary": "A faculty member from BRAC University delivered a lecture at an international architects' festival."
         },
         {
             "title": "BRAC University hosts session with Aunkur AI, Startup of the Year",
             "date": "14 Dec 2026",
-            "category": "Event",
+            "category": "News",
             "summary": "BRAC University hosted an interactive session featuring Aunkur AI, recognized as the Startup of the Year."
         }
     ]
