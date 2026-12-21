@@ -3,14 +3,14 @@
         {
             "title": "LLB Final Exam Schedule: Fall 2026",
             "date": "20 Dec",
-            "category": "Notice",
-            "summary": "The final exam schedule for the LLB program for the Fall 2026 semester has been announced."
+            "category": "Academic",
+            "summary": "The schedule for the Fall 2026 LLB Final Examination has been announced."
         },
         {
             "title": "Pre-registration (Phase 1) Schedule, Spring 2027",
             "date": "17 Dec",
-            "category": "Notice",
-            "summary": "The schedule for Phase 1 pre-registration for the upcoming Spring 2027 semester has been released."
+            "category": "Academic",
+            "summary": "Details regarding the Spring 2027 Phase 1 pre-registration schedule have been released for students."
         },
         {
             "title": "Call for Applications: M.Sc. Research Stipend",
@@ -22,25 +22,25 @@
             "title": "SICIP Recruitment Circular",
             "date": "14 Dec",
             "category": "Notice",
-            "summary": "A recruitment circular for SICIP has been published."
+            "summary": "A recruitment circular has been published under SICIP."
         },
         {
             "title": "Architecture department holds annual town hall meeting",
-            "date": "20 Dec 2026",
-            "category": "News",
-            "summary": "The Department of Architecture recently held its annual town hall meeting."
+            "date": "20 Dec",
+            "category": "Event",
+            "summary": "The Architecture department successfully organized its annual town hall meeting."
         },
         {
             "title": "BRAC University student-led team wins international pitch competition with gamified learning app",
-            "date": "20 Dec 2026",
+            "date": "20 Dec",
             "category": "News",
-            "summary": "A student-led team from BRAC University won an international pitch competition using a gamified learning app."
+            "summary": "A student-led team from BRAC University secured an international pitch competition victory using an innovative gamified learning application."
         },
         {
             "title": "‘তবু অনন্ত জাগে’: BRAC University students pay tribute to Sir Fazle Hasan Abed",
-            "date": "17 Dec 2026",
+            "date": "17 Dec",
             "category": "News",
-            "summary": "Students of BRAC University paid tribute to the institution's founder, Sir Fazle Hasan Abed."
+            "summary": "Students of BRAC University gathered to pay tribute to the university's founder, Sir Fazle Hasan Abed."
         }
     ]
 }
