@@ -1,3 +1,46 @@
 {
-    "bracu_official": []
+    "bracu_official": [
+        {
+            "title": "LLB Final Exam Schedule: Fall 2026",
+            "date": "20 Dec",
+            "category": "Notice",
+            "summary": "The final exam schedule for the LLB program for the Fall 2026 semester has been announced."
+        },
+        {
+            "title": "Pre-registration (Phase 1) Schedule, Spring 2027",
+            "date": "17 Dec",
+            "category": "Academic",
+            "summary": "Phase 1 pre-registration schedule for the upcoming Spring 2027 semester has been released."
+        },
+        {
+            "title": "Call for Applications: M.Sc. Research Stipend",
+            "date": "17 Dec",
+            "category": "Notice",
+            "summary": "Applications are now open for the M.Sc. Research Stipend."
+        },
+        {
+            "title": "SICIP Recruitment Circular",
+            "date": "14 Dec",
+            "category": "Notice",
+            "summary": "A new recruitment circular has been published under SICIP."
+        },
+        {
+            "title": "BRAC University plans research with Bangladesh Navy",
+            "date": "22 Dec 2026",
+            "category": "News",
+            "summary": "BRAC University is planning collaborative research initiatives with the Bangladesh Navy."
+        },
+        {
+            "title": "BRAC University organizes self-defense programme to empower women students",
+            "date": "22 Dec 2026",
+            "category": "Event",
+            "summary": "An empowerment program featuring self-defense training was organized for women students."
+        },
+        {
+            "title": "Architecture department holds annual town hall meeting",
+            "date": "20 Dec 2026",
+            "category": "Event",
+            "summary": "The Architecture department successfully hosted its annual town hall meeting."
+        }
+    ]
 }
