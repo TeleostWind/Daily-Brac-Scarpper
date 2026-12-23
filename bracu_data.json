@@ -3,44 +3,50 @@
         {
             "title": "LLB Final Exam Schedule: Fall 2026",
             "date": "20 Dec",
-            "category": "Notice",
-            "summary": "The final exam schedule for the LLB program for the Fall 2026 semester has been announced."
+            "category": "Academic",
+            "summary": "Announcement of the final exam schedule for the LLB program for the Fall 2026 semester."
         },
         {
             "title": "Pre-registration (Phase 1) Schedule, Spring 2027",
             "date": "17 Dec",
             "category": "Academic",
-            "summary": "Phase 1 pre-registration schedule for the upcoming Spring 2027 semester has been released."
+            "summary": "Notice regarding the Phase 1 pre-registration schedule for the upcoming Spring 2027 semester."
         },
         {
             "title": "Call for Applications: M.Sc. Research Stipend",
             "date": "17 Dec",
             "category": "Notice",
-            "summary": "Applications are now open for the M.Sc. Research Stipend."
+            "summary": "An announcement calling for applications for the M.Sc. Research Stipend."
         },
         {
             "title": "SICIP Recruitment Circular",
             "date": "14 Dec",
             "category": "Notice",
-            "summary": "A new recruitment circular has been published under SICIP."
+            "summary": "Recruitment circular issued under the SICIP initiative."
+        },
+        {
+            "title": "Final Examinations",
+            "date": "10 Dec",
+            "category": "Academic",
+            "summary": "Notice regarding the commencement of final examinations."
         },
         {
             "title": "BRAC University plans research with Bangladesh Navy",
             "date": "22 Dec 2026",
             "category": "News",
-            "summary": "BRAC University is planning collaborative research initiatives with the Bangladesh Navy."
+            "summary": "BRAC University has announced plans to collaborate on research initiatives with the Bangladesh Navy."
         },
         {
             "title": "BRAC University organizes self-defense programme to empower women students",
             "date": "22 Dec 2026",
             "category": "Event",
-            "summary": "An empowerment program featuring self-defense training was organized for women students."
+            "summary": "An event was organized to empower women students through a dedicated self-defense training programme."
         },
         {
             "title": "Architecture department holds annual town hall meeting",
             "date": "20 Dec 2026",
             "category": "Event",
-            "summary": "The Architecture department successfully hosted its annual town hall meeting."
+            "summary": "The Department of Architecture successfully held its annual town hall meeting to discuss department updates and plans."
         }
     ]
 }
