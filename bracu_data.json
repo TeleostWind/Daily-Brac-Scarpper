@@ -1,52 +1,46 @@
 {
     "bracu_official": [
         {
-            "title": "LLB Final Exam Schedule: Fall 2026",
-            "date": "20 Dec",
+            "title": "UG Pre-registration (Phase 2) Schedule, Spring 2027",
+            "date": "27 Dec 2026",
             "category": "Academic",
-            "summary": "The final examination schedule for the LLB program for the Fall 2026 semester has been announced."
+            "summary": "Schedule announced for undergraduate pre-registration phase 2 for the Spring 2027 semester."
+        },
+        {
+            "title": "LLB Final Exam Schedule: Fall 2026",
+            "date": "20 Dec 2026",
+            "category": "Academic",
+            "summary": "The final examination schedule for the LLB program for the Fall 2026 semester has been released."
         },
         {
             "title": "Pre-registration (Phase 1) Schedule, Spring 2027",
-            "date": "17 Dec",
+            "date": "17 Dec 2026",
             "category": "Academic",
-            "summary": "Phase 1 pre-registration schedule for the upcoming Spring 2027 semester has been released."
+            "summary": "Phase 1 pre-registration schedule for the Spring 2027 semester is now available."
         },
         {
             "title": "Call for Applications: M.Sc. Research Stipend",
-            "date": "17 Dec",
+            "date": "17 Dec 2026",
             "category": "Notice",
-            "summary": "Applications are currently being invited for the M.Sc. Research Stipend."
-        },
-        {
-            "title": "SICIP Recruitment Circular",
-            "date": "14 Dec",
-            "category": "Notice",
-            "summary": "A recruitment circular for SICIP has been published by the university."
-        },
-        {
-            "title": "Final Examinations",
-            "date": "10 Dec",
-            "category": "Academic",
-            "summary": "Notice regarding the scheduling of final examinations."
+            "summary": "Applications are invited for the M.Sc. Research Stipend program."
         },
         {
             "title": "BRAC University hosts Columbia professor Akeel Bilgrami’s lecture on liberalism and identity",
-            "date": "December 23rd, 2026",
-            "category": "News",
+            "date": "23 Dec 2026",
+            "category": "Event",
             "summary": "BRAC University hosted a lecture by Columbia professor Akeel Bilgrami focusing on liberalism and identity."
         },
         {
             "title": "BRAC University plans research with Bangladesh Navy",
-            "date": "December 22nd, 2026",
+            "date": "22 Dec 2026",
             "category": "News",
             "summary": "BRAC University announced plans to collaborate on research initiatives with the Bangladesh Navy."
         },
         {
             "title": "BRAC University organizes self-defense programme to empower women students",
-            "date": "December 22nd, 2026",
+            "date": "22 Dec 2026",
             "category": "Event",
-            "summary": "An empowering self-defense programme was organized by the university specifically for female students."
+            "summary": "A self-defense program was organized by the university to empower women students and build confidence."
         }
     ]
 }
